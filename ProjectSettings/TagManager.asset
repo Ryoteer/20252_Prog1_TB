@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Enemy
+  - Player Projectile
+  - Enemy Projectile
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Map
+  - Props
+  - Walkable Surface
+  - Non-Walkable Surface
+  m_SortingLayers:
+  - name: Map
+    uniqueID: 1670622399
+    locked: 0
+  - name: Background
+    uniqueID: 2137432093
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Foreground
+    uniqueID: 684336797
+    locked: 0
+  - name: UI
+    uniqueID: 744147333
+    locked: 0
